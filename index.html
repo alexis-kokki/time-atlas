@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101b30"><title>TimeAtlas</title><link rel="manifest" href="manifest.json"><link rel="stylesheet" href="css/styles.css"><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"></head>
+<body><main><header><div><h1>TimeAtlas</h1><small>Explore time around the world</small></div><button id="language">EL</button><button id="theme" aria-label="Toggle theme">☀</button></header>
+<section><small data-t="local">Your local time</small><div class="clock" id="local"></div><small id="localZone"></small></section>
+<nav><button data-tab="map" data-t="map">Map</button><button data-tab="favorites" data-t="favorites">Favorites</button><button data-tab="compare" data-t="compare">Compare</button><button data-tab="meeting" data-t="meeting">Meeting</button></nav>
+<section id="mapPanel"><label data-t="search">Search country or city</label><input id="search" list="countries" placeholder="Japan, Tokyo…"><datalist id="countries"></datalist><div id="map"></div><p id="status" role="status"></p><div id="country"></div></section>
+<section id="favoritesPanel" hidden><h2 data-t="favorites">Favorites</h2><div id="favorites"></div></section>
+<section id="comparePanel" hidden><h2 data-t="compare">Compare</h2><label data-t="instant">Date and time in your local zone</label><input id="instant" type="datetime-local"><button id="now" data-t="now">Now</button><div id="comparison"></div></section>
+<section id="meetingPanel" hidden><h2 data-t="meeting">Meeting</h2><p data-t="meetingHint">Find times when all favorite cities are between 09:00 and 17:00.</p><input id="meetingDate" type="date"><div id="meetingResults"></div></section>
+<footer>TimeAtlas · <a href="https://www.naturalearthdata.com/">Natural Earth</a> · <a href="https://www.iana.org/time-zones">IANA</a></footer></main>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><script src="js/app.js" type="module"></script></body></html>
